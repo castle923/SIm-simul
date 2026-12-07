@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dashboard",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-3.15", "train/dataset_server.py"],
+      "port": 8765
+    }
+  ]
+}

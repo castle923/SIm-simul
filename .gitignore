@@ -1,0 +1,11 @@
+# weights, datasets and training output: regenerated with train/train_all.sh
+*.pt
+*.onnx
+train/.venv/
+train/dataset/
+train/runs/
+runs/
+model_previews/
+# local backups of the dashboard
+dashboard/index.v*.bak.html
+__pycache__/
